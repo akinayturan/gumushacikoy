@@ -1,8 +1,8 @@
 ---
 title: Aileler
-description: Gümüşhacıköy’de aile adları, yerleşim ve gündelik hayat üzerine kaynaklı kayıtlar.
+description: Gümüşhacıköy’de aile adları, tarihî lakaplar, soyadları ve gündelik hayat üzerine kaynaklı kayıtlar.
 ---
-İlk kayıtlar, Sirarpi ve Hagop Sözüdoğru’nun 2019’da yayımlanan anlatılarına dayanıyor. Aile sayfalarında kaynakta geçen adlar ve varsa anlatı veya soy ağacı bilgileri yer alıyor.
+Aile sayfalarında kaynaklarda geçen adlar, soyadı değişiklikleri ve bilinen kuşak bağları yer alıyor. Sirarpi ve Hagop Sözüdoğru’nun anlatılarında Çobanyan ile Sözüdoğru, Solakyan ile Özsolak gibi örnekler bulunuyor. Gümüş kazasının 18. yüzyıl kayıtlarına [defterlerde geçen lakaplar]({{< relref "/defterler" >}}#gumus-kazasi-lakaplari) bölümünden ulaşabilirsiniz.
 
 [Kişiler]({{< relref "/kisiler" >}}) · [Sözlü tarih]({{< relref "/sozlu-tarih" >}})
 

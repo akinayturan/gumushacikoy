@@ -20,3 +20,10 @@ layout: kaynakca
 ### Haliliye Medresesi ve Garip Hafız {#haliliye}
 
 İl Kültür ve Turizm Müdürlüğü, Garip Hafız olarak bilinen İbrahim Hakkı Güloğlu’nun kabrini Gümüş’teki Haliliye Medresesi’nin avlusunda gösterir. [Haliliye Medresesi](https://amasya.ktb.gov.tr/TR-59533/haliliye-medresesi.html)
+
+## Aileler, lakaplar ve defterler
+
+- Buket Çelik, *18. Yüzyılda Gümüş Kazâsı’ndaki Müslüman Erkek Şahıs Adları, Ünvanları ve Lakapları (1742–1774)*, 2026, s. 28–41. [Makale](https://doi.org/10.62425/history.1937513)
+- Sevcan Aslan, *Temettuat Defterlerine Göre XIX. Yüzyıl Ortalarında Gümüşhacıköy Kazasının Sosyo-Ekonomik Durumu (1844–1845)*, yüksek lisans tezi, 2015. [Tez künyesi ve özeti](https://tezara.org/theses/417946)
+- Burhan Kaçar, *Gevherî Divanı Metin Tahlili*, Marmara Üniversitesi, doktora tezi, 1994, s. 1–2. [Tez](https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/5E/T0090396.pdf#page=18)
+- Nurettin Albayrak, *Gevherî*, TDV İslâm Ansiklopedisi. [Ansiklopedi maddesi](https://islamansiklopedisi.org.tr/gevheri)
